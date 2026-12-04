@@ -1,69 +1,282 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio - Badru</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
-        integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Badru — Backend Developer (Node.js, NestJS, Go)</title>
+<meta name="description" content="Backend developer with 3 years of experience building production REST APIs in Node.js, TypeScript, NestJS and Go, including integrations with government services. Portfolio projects, skills and contact.">
+<meta name="author" content="Badru">
+<link rel="canonical" href="https://badruti94.github.io/">
+<meta name="theme-color" content="#F7F8F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12161A" media="(prefers-color-scheme: dark)">
+
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Badru — Portfolio">
+<meta property="og:title" content="Badru — Backend Developer (Node.js, NestJS, Go)">
+<meta property="og:description" content="3 years building production REST APIs: Node.js, TypeScript, NestJS, Go and PostgreSQL. Portfolio projects and contact.">
+<meta property="og:url" content="https://badruti94.github.io/">
+<meta property="og:image" content="https://badruti94.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Badru — Backend Developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Badru — Backend Developer">
+<meta name="twitter:description" content="REST APIs with Node.js, TypeScript, NestJS, Go and PostgreSQL.">
+<meta name="twitter:image" content="https://badruti94.github.io/og-image.png">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('theme');
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    } catch (e) { /* localStorage blocked: fall back to CSS media query */ }
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Badru",
+  "url": "https://badruti94.github.io/",
+  "image": "https://badruti94.github.io/og-image.png",
+  "jobTitle": "Backend Developer",
+  "knowsAbout": ["Node.js", "TypeScript", "NestJS", "Go", "PostgreSQL", "REST API"],
+  "address": { "@type": "PostalAddress", "addressCountry": "ID" },
+  "sameAs": [
+    "https://github.com/badruti94",
+    "https://www.linkedin.com/in/badru-akfm"
+  ]
+}
+</script>
 </head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
 
-<body class="" >
-    <header>
-        <nav>
-            <ul>
-                <li><a href="#about-me">About Me</a></li>
-                <li><a href="#skill">Skill</a></li>
-                <li><a href="#project">Project</a></li>
-                <li><a href="#contact-me">Contact Me</a></li>
-                <li id="dark-btn" > <i class="fas fa-moon" ></i> </li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <div id="about-me" class="about-me-wrapper">
-            <div class="about-me">
-                <div class="pp">
-                    <img src="./img/badru.jpg" alt="Badru">
-                    <div class="medsos">
-                        <a href="https://github.com/badruti94" target="_blank" ><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/badru-akfm" target="_blank" ><i class="fab fa-linkedin"></i></a>
-                        <a href="mailto:badruakfm@gmail.com" target="_blank" ><i class="fas fa-envelope"></i></a>
-                    </div>
-                </div>
-                <div class="info">
-                    <h1>About Me</h1>
-                    <p>Backend Developer with 3 years of professional experience building REST APIs with Node.js, TypeScript, and NestJS, including government integration services.
-                        <br>
-                        <br>I also build portfolio APIs to keep learning and sharpening my backend skills. Feel free to take a look.</p>
-                    <div class="cv">
-                        <a href="https://drive.google.com/file/d/1wBdMnWdxEVyX_PMbwAmNLf6F_7xb139S/view?usp=drivesdk" target="_blank">Download CV</a>
-                    </div>
-                </div>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5z"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.4 20.4h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6h.1c.5-.9 1.7-1.9 3.4-1.9 3.6 0 4.2 2.4 4.2 5.4v6.3zM5.3 7.4a2 2 0 1 1 0-4.1 2 2 0 0 1 0 4.1zM7.1 20.4H3.6V9h3.5v11.4zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 5.5h18v13H3z"/><path fill="none" stroke="currentColor" stroke-width="1.8" d="m3.5 6.2 8.5 6.6 8.5-6.6"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.6-1.5-.9-2.1-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.9 1.2 2.9.8 3.4.8.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.2-.3-.2-.5-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4L2 21.8l1.4-4.9A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.4 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 1.8v2.4M12 19.8v2.4M1.8 12h2.4M19.8 12h2.4M4.8 4.8l1.7 1.7M17.5 17.5l1.7 1.7M19.2 4.8l-1.7 1.7M6.5 17.5l-1.7 1.7"/></g></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="currentColor" d="M21 14.2A9 9 0 0 1 9.8 3 9.1 9.1 0 1 0 21 14.2z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h13M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3v11M7.5 10.5 12 15l4.5-4.5M4 20h16"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">B</span>
+      <span>badru<span class="dim">.dev</span></span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">
+      <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top" class="container hero">
+    <div class="hero-text">
+      <p class="eyebrow">Backend Developer</p>
+      <h1>Badru</h1>
+      <p class="lede">I build production REST APIs with <strong>Node.js</strong>, <strong>TypeScript</strong> and <strong>NestJS</strong> — and more recently <strong>Go</strong>. Three years in, mostly API design, data modelling and integrations with government services.</p>
+      <p class="status"><span class="dot" aria-hidden="true"></span> Based in Indonesia — open to backend roles</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#projects">View projects <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="https://github.com/badruti94" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a>
+        <a class="btn btn-ghost" href="mailto:badruakfm@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> Email</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="img/badru.webp" width="300" height="400" alt="Portrait of Badru" fetchpriority="high">
+    </div>
+  </div>
+
+  <section id="about" class="section">
+    <div class="container">
+      <p class="label">01 — About</p>
+      <h2>Backend work, end to end</h2>
+      <div class="prose">
+        <p>I have spent the last three years building APIs that other people's products depend on: authentication, order and payment flows, webhooks, and integrations with government services. Most of it is Node.js and TypeScript on top of PostgreSQL, with NestJS or Express as the framework, and Go when a service needs something leaner.</p>
+        <p>What I care about is the boring part — schemas that make sense a year later, endpoints that behave predictably, validation at the edge, and tests that catch the regression before a user does. The projects below are portfolio work: real code and real databases, not tutorials followed line by line.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="section">
+    <div class="container">
+      <p class="label">02 — Experience</p>
+      <h2>Where I have worked</h2>
+      <!-- TODO(badru): ganti judul di bawah dengan nama perusahaan dan tambahkan periode (mis. 2023 — sekarang). -->
+      <article class="job">
+        <div class="job-head">
+          <h3>Backend Developer</h3>
+          <p class="meta">3+ years · Indonesia</p>
+        </div>
+        <ul class="bullets">
+          <li>Build and maintain REST APIs with Node.js, TypeScript, NestJS, Express and PostgreSQL.</li>
+          <li>Work on integrations with government services — authentication, data exchange and webhook flows.</li>
+          <li>Model relational schemas with TypeORM and Sequelize, write migrations, and document endpoints with Swagger / OpenAPI.</li>
+          <li>Write unit and end-to-end tests with Jest and Supertest, and keep services containerised with Docker.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="container">
+      <p class="label">03 — Skills</p>
+      <h2>What I work with</h2>
+      <div class="skills">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <ul class="chips"><li>TypeScript</li><li>JavaScript</li><li>Go</li><li>PHP</li><li>Python</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Backend</h3>
+          <ul class="chips"><li>Node.js</li><li>NestJS</li><li>Express</li><li>REST API</li><li>JWT / OAuth 2.0</li><li>Swagger</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Data</h3>
+          <ul class="chips"><li>PostgreSQL</li><li>TypeORM</li><li>Sequelize</li><li>Redis</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Frontend</h3>
+          <ul class="chips"><li>React</li><li>Vite</li><li>HTML / CSS</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Tools &amp; ops</h3>
+          <ul class="chips"><li>Docker</li><li>Git</li><li>RabbitMQ</li><li>Jest</li><li>n8n</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <p class="label">04 — Projects</p>
+      <h2>Selected work</h2>
+      <p class="section-note">Portfolio projects — each one has a public repository with setup instructions.</p>
+      <div class="cards">
+
+        <article class="card">
+          <img src="img/projects/pulsa-online.svg" width="800" height="450" alt="pulsa-online cover" loading="lazy">
+          <div class="card-body">
+            <h3>pulsa-online</h3>
+            <p>REST API for digital product orders: JWT auth, product catalogue, orders, payment webhooks, wallet and supplier integration. A React storefront consumes it.</p>
+            <ul class="tags"><li>NestJS</li><li>TypeORM</li><li>PostgreSQL</li><li>Webhooks</li></ul>
+            <div class="links">
+              <a href="https://github.com/badruti94/pulsa-online" target="_blank" rel="noopener noreferrer" aria-label="pulsa-online backend source on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Backend</a>
+              <a href="https://github.com/badruti94/pulsa-online-fe" target="_blank" rel="noopener noreferrer" aria-label="pulsa-online frontend source on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Frontend</a>
             </div>
-        </div>
-        <div class="wrapper">
-            <section id="skill" >
-                <h2># Skill</h2>
-                <p style="font-size: 20px;" >JavaScript, TypeScript, NestJS, Node.js, Express.js, PostgreSQL, Golang, Laravel, React.js, Docker</p>
-            </section>
-            <section id="project" >
-                <h2># Project</h2>
-                <div class="card-wrapper" id="projects"></div>
-                <noscript><p>Enable JavaScript to view projects, or visit <a href="https://github.com/badruti94" target="_blank">my GitHub profile</a>.</p></noscript>
-            </section>
-        </div>
+          </div>
+        </article>
 
-    </main>
-    <footer>
-        <span id="contact-me" >Contact Me : &copy; <a href="https://wa.me/6285942192271" target="_blank">085942192271</a></span>
-    </footer>
+        <article class="card">
+          <img src="img/projects/toko-buku.svg" width="800" height="450" alt="toko-buku cover" loading="lazy">
+          <div class="card-body">
+            <h3>toko-buku</h3>
+            <p>Bookstore API covering authors, categories, books, wishlists and orders, with file upload and pagination. Frontend includes an EPUB reader.</p>
+            <ul class="tags"><li>NestJS</li><li>TypeORM</li><li>PostgreSQL</li><li>File upload</li></ul>
+            <div class="links">
+              <a href="https://github.com/badruti94/toko-buku" target="_blank" rel="noopener noreferrer" aria-label="toko-buku backend source on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Backend</a>
+              <a href="https://github.com/badruti94/toko-buku-fe" target="_blank" rel="noopener noreferrer" aria-label="toko-buku frontend source on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Frontend</a>
+            </div>
+          </div>
+        </article>
 
-    <script src="./data.js"></script>
-    <script src="./script.js"></script>
+        <article class="card">
+          <img src="img/projects/rp-chat.svg" width="800" height="450" alt="rp-chat cover" loading="lazy">
+          <div class="card-body">
+            <h3>rp-chat</h3>
+            <p>Roleplay chat platform: characters, chat sessions and message history. NestJS API with a React (Vite) installable PWA on the front end.</p>
+            <ul class="tags"><li>NestJS</li><li>PostgreSQL</li><li>React</li><li>PWA</li></ul>
+            <div class="links">
+              <a href="https://github.com/badruti94/rp-chat-backend" target="_blank" rel="noopener noreferrer" aria-label="rp-chat backend source on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Backend</a>
+              <a href="https://github.com/badruti94/rp-chat-frontend" target="_blank" rel="noopener noreferrer" aria-label="rp-chat frontend source on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Frontend</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="img/projects/inventory-order-api.svg" width="800" height="450" alt="inventory-order-api cover" loading="lazy">
+          <div class="card-body">
+            <h3>inventory-order-api</h3>
+            <p>Inventory and order management API with role-based access, request validation, migrations and generated OpenAPI documentation.</p>
+            <ul class="tags"><li>Express</li><li>Sequelize</li><li>PostgreSQL</li><li>Swagger</li></ul>
+            <div class="links">
+              <a href="https://github.com/badruti94/inventory-order-api" target="_blank" rel="noopener noreferrer" aria-label="inventory-order-api source on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="img/projects/oauth-demo.svg" width="800" height="450" alt="oauth-demo cover" loading="lazy">
+          <div class="card-body">
+            <h3>oauth-demo</h3>
+            <p>End-to-end OAuth 2.0 / OIDC demo: sign in with Google, code exchange, refresh tokens and protected routes, with a minimal client to walk through the flow.</p>
+            <ul class="tags"><li>Node.js</li><li>OAuth 2.0</li><li>JWT</li></ul>
+            <div class="links">
+              <a href="https://github.com/badruti94/oauth-demo-backend" target="_blank" rel="noopener noreferrer" aria-label="oauth-demo backend source on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Backend</a>
+              <a href="https://github.com/badruti94/oauth-demo-frontend" target="_blank" rel="noopener noreferrer" aria-label="oauth-demo frontend source on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Client</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="img/projects/pdfcomp.svg" width="800" height="450" alt="pdfcomp cover" loading="lazy">
+          <div class="card-body">
+            <h3>pdfcomp</h3>
+            <p>Small CLI that shrinks PDFs by downscaling embedded images to JPEG, with a <code>--target-mb</code> mode and a byte-level check that text stays intact.</p>
+            <ul class="tags"><li>Python</li><li>PyMuPDF</li><li>Pillow</li><li>CLI</li></ul>
+            <div class="links">
+              <a href="https://github.com/badruti94/pdfcomp" target="_blank" rel="noopener noreferrer" aria-label="pdfcomp source on GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Code</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container contact">
+      <p class="label">05 — Contact</p>
+      <h2>Let's talk</h2>
+      <p class="prose">I am open to backend roles and freelance API work. The fastest way to reach me is email.</p>
+      <p class="mail"><a href="mailto:badruakfm@gmail.com">badruakfm@gmail.com</a></p>
+      <div class="contact-links">
+        <a href="https://github.com/badruti94" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> github.com/badruti94</a>
+        <a href="https://www.linkedin.com/in/badru-akfm" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg> LinkedIn</a>
+        <a href="https://wa.me/6285942192271" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> WhatsApp</a>
+        <a href="https://drive.google.com/file/d/1wBdMnWdxEVyX_PMbwAmNLf6F_7xb139S/view" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> CV (PDF)</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; <span id="year">2026</span> Badru · Hand-written HTML, CSS and JavaScript</p>
+    <p><a href="#top">Back to top</a></p>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
 </body>
-
 </html>

@@ -1,62 +1,55 @@
-document.addEventListener('DOMContentLoaded', () => {
+/* Theme toggle, active nav item, footer year. No dependencies. */
+(function () {
+  var root = document.documentElement;
+  var toggle = document.getElementById('theme-toggle');
 
-    const getMode = () => {
-        return localStorage.getItem('mode') || 'light'
-    }
-    const setMode = mode => {
-        localStorage.setItem('mode', mode)
-    }
+  function setLabel() {
+    var dark = root.dataset.theme === 'dark';
+    toggle.setAttribute('aria-pressed', String(dark));
+    toggle.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
+  }
 
-    const changeMode = () => {
-        if (getMode() === 'light') {
-            document.querySelector('body').classList.add('dark')
-            document.querySelector('#dark-btn').innerHTML = '<i class="fas fa-sun" ></i>'
+  function stored() {
+    try { return localStorage.getItem('theme'); } catch (e) { return null; }
+  }
 
-            setMode('dark')
-        } else {
-            document.querySelector('body').classList.remove('dark')
-            document.querySelector('#dark-btn').innerHTML = '<i class="fas fa-moon" ></i>'
+  setLabel();
 
-            setMode('light')
-        }
-    }
+  toggle.addEventListener('click', function () {
+    var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch (e) { /* ignore */ }
+    setLabel();
+  });
 
-    const loadMode = () => {
-        if(getMode() === 'dark'){
-            document.querySelector('body').classList.add('dark')
-            document.querySelector('#dark-btn').innerHTML = '<i class="fas fa-sun" ></i>'
-        }
-    }
+  // Follow the OS preference only while the visitor has not chosen a theme.
+  var mq = window.matchMedia('(prefers-color-scheme: dark)');
+  mq.addEventListener('change', function (event) {
+    if (stored()) return;
+    root.dataset.theme = event.matches ? 'dark' : 'light';
+    setLabel();
+  });
 
-    loadMode()
+  // Highlight the section currently in view.
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  var sections = links
+    .map(function (a) { return document.querySelector(a.getAttribute('href')); })
+    .filter(Boolean);
 
-    document.querySelector('#dark-btn').addEventListener('click', changeMode)
+  if ('IntersectionObserver' in window && sections.length) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        links.forEach(function (a) {
+          var active = a.getAttribute('href') === '#' + entry.target.id;
+          if (active) { a.setAttribute('aria-current', 'true'); }
+          else { a.removeAttribute('aria-current'); }
+        });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function (s) { observer.observe(s); });
+  }
 
-
-    let html = ''
-    projects.sort((a,b) => b.id - a.id).forEach(project => {
-        let github_link = ''
-
-        project.githubs.forEach(github => {
-            github_link += `<li><a href="${github}" target="_blank" > <i class="fab fa-github"></i> </a></li>`
-        })
-
-        const web_link = project.web ? `<li><a href="${project.web}" target="_blank" > <i class="fas fa-globe"></i> </a></li>` : '';
-
-        html += `
-        <div class="card project">
-            <img src="./img/projects/${project.image}" alt="">
-            <div class="info">
-                <h3>${project.title}</h3>
-                <p>${project.description}
-                </p>
-                <ul class="link">
-                    ${github_link}
-                    ${web_link}
-                </ul>
-            </div>
-        </div>
-        `;
-    })
-    document.querySelector('#projects').innerHTML = html;
-})
+  var year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+})();
