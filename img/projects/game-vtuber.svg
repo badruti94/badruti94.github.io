@@ -1,19 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="game-vtuber cover">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="04 / game">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1C2327"/><stop offset="1" stop-color="#111518"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1C2327"/><stop offset="1" stop-color="#101417"/></linearGradient>
 <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#8FB89A" stop-opacity=".16"/><stop offset="1" stop-color="#8FB89A" stop-opacity="0"/></radialGradient>
 </defs>
 <rect width="800" height="450" fill="url(#bg)"/>
 <rect width="800" height="450" fill="url(#grid)"/>
-<circle cx="690" cy="80" r="170" fill="#8FB89A" opacity=".07"/>
-<g stroke="#8FB89A" stroke-opacity=".45" stroke-width="1.5" fill="none">
-<path d="M630 140 L705 180"/><path d="M705 180 L630 230"/><path d="M630 230 L705 300"/>
-</g>
-<g fill="#8FB89A"><circle cx="630" cy="140" r="7"/><circle cx="705" cy="180" r="5"/><circle cx="630" cy="230" r="5"/><circle cx="705" cy="300" r="5"/></g>
+<circle cx="620" cy="210" r="240" fill="url(#glow)"/>
+<path d="M500 150 L500 290" stroke="#8FB89A" stroke-opacity=".16" stroke-width="1.5" stroke-dasharray="3 8"/><path d="M560 230 L560 370" stroke="#8FB89A" stroke-opacity=".16" stroke-width="1.5" stroke-dasharray="3 8"/><path d="M620 126 L620 266" stroke="#8FB89A" stroke-opacity=".16" stroke-width="1.5" stroke-dasharray="3 8"/><path d="M680 200 L680 340" stroke="#8FB89A" stroke-opacity=".16" stroke-width="1.5" stroke-dasharray="3 8"/><path d="M730 150 L730 290" stroke="#8FB89A" stroke-opacity=".16" stroke-width="1.5" stroke-dasharray="3 8"/><path d="M590 330 L590 470" stroke="#8FB89A" stroke-opacity=".16" stroke-width="1.5" stroke-dasharray="3 8"/><path d="M660 360 L660 500" stroke="#8FB89A" stroke-opacity=".16" stroke-width="1.5" stroke-dasharray="3 8"/><path d="M520 380 L520 520" stroke="#8FB89A" stroke-opacity=".16" stroke-width="1.5" stroke-dasharray="3 8"/><g><circle cx="500" cy="120" r="10" fill="#8FB89A" opacity="0.85"/><circle cx="560" cy="200" r="7" fill="#8FB89A" opacity="0.6"/><circle cx="620" cy="96" r="12" fill="#8FB89A" opacity="0.9"/><circle cx="680" cy="170" r="8" fill="#8FB89A" opacity="0.65"/><circle cx="730" cy="120" r="6" fill="#8FB89A" opacity="0.5"/><circle cx="590" cy="300" r="9" fill="#8FB89A" opacity="0.7"/><circle cx="660" cy="330" r="6" fill="#8FB89A" opacity="0.45"/><circle cx="520" cy="350" r="5" fill="#8FB89A" opacity="0.4"/></g>
+<g stroke="#8FB89A" stroke-opacity=".18" stroke-width="1.5" stroke-dasharray="3 8"><path d="M540 96 L540 352"/><path d="M700 238 L700 352"/></g><circle cx="540" cy="88" r="8" fill="#8FB89A" opacity=".75"/><circle cx="700" cy="228" r="6" fill="#8FB89A" opacity=".6"/><rect x="560" y="366" width="96" height="10" rx="5" fill="#8FB89A" opacity=".8"/><rect x="470" y="404" width="200" height="2" fill="#8FB89A" opacity=".22"/>
 <rect x="56" y="58" width="4" height="34" fill="#8FB89A"/>
 <text x="76" y="84" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" letter-spacing="1.5" fill="#8FB89A">04 / game</text>
-<text x="56" y="203" font-family="ui-sans-serif,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="44" font-weight="700" fill="#F3F5F4">game-vtuber</text>
-<text x="56" y="243" font-family="ui-sans-serif,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="18" fill="#A9B4AE">2D catch-the-item game for OBS</text>
-<text x="56" y="392" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" fill="#6E7A74">Phaser 4 · TypeScript · Vite</text>
-<rect x="56" y="405" width="128" height="2" fill="#8FB89A" opacity=".55"/>
 </svg>

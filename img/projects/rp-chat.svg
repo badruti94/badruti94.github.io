@@ -1,27 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="rp-chat cover">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="03 / project">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1C2327"/><stop offset="1" stop-color="#111518"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1C2327"/><stop offset="1" stop-color="#101417"/></linearGradient>
 <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#8FB89A" stop-opacity=".16"/><stop offset="1" stop-color="#8FB89A" stop-opacity="0"/></radialGradient>
 </defs>
 <rect width="800" height="450" fill="url(#bg)"/>
 <rect width="800" height="450" fill="url(#grid)"/>
-<circle cx="690" cy="80" r="170" fill="#8FB89A" opacity=".07"/>
-<g stroke="#8FB89A" stroke-opacity=".45" stroke-width="1.5" fill="none">
-<path d="M610 120 L690 150"/>
-<path d="M690 150 L610 290"/>
-<path d="M610 120 L690 240"/>
-<path d="M690 240 L610 290"/>
+<circle cx="620" cy="210" r="240" fill="url(#glow)"/>
+<g fill="none" stroke="#8FB89A" stroke-opacity=".55" stroke-width="1.8">
+<rect x="470" y="135" width="150" height="62" rx="16"/><rect x="560" y="215" width="130" height="54" rx="14"/>
+<path d="M500 197 L500 212 L516 200"/>
 </g>
-<g fill="#8FB89A">
-<circle cx="610" cy="120" r="7"/>
-<circle cx="690" cy="150" r="5"/>
-<circle cx="690" cy="240" r="5"/>
-<circle cx="610" cy="290" r="5"/>
-</g>
+<g fill="#8FB89A"><circle cx="500" cy="166" r="4" opacity=".8"/><circle cx="524" cy="166" r="4" opacity=".6"/><circle cx="548" cy="166" r="4" opacity=".4"/>
+<circle cx="592" cy="242" r="3.5" opacity=".7"/><circle cx="614" cy="242" r="3.5" opacity=".5"/><circle cx="636" cy="242" r="3.5" opacity=".35"/></g>
 <rect x="56" y="58" width="4" height="34" fill="#8FB89A"/>
 <text x="76" y="84" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" letter-spacing="1.5" fill="#8FB89A">03 / project</text>
-<text x="56" y="203" font-family="ui-sans-serif,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="#F3F5F4">rp-chat</text>
-<text x="56" y="243" font-family="ui-sans-serif,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="18" fill="#A9B4AE">roleplay chat platform</text>
-<text x="56" y="392" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" fill="#6E7A74">NestJS · PostgreSQL · React</text>
-<rect x="56" y="405" width="128" height="2" fill="#8FB89A" opacity=".55"/>
 </svg>
