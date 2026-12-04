@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="game-vtuber cover">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1C2327"/><stop offset="1" stop-color="#111518"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<rect width="800" height="450" fill="url(#grid)"/>
+<circle cx="690" cy="80" r="170" fill="#8FB89A" opacity=".07"/>
+<g stroke="#8FB89A" stroke-opacity=".45" stroke-width="1.5" fill="none">
+<path d="M630 140 L705 180"/><path d="M705 180 L630 230"/><path d="M630 230 L705 300"/>
+</g>
+<g fill="#8FB89A"><circle cx="630" cy="140" r="7"/><circle cx="705" cy="180" r="5"/><circle cx="630" cy="230" r="5"/><circle cx="705" cy="300" r="5"/></g>
+<rect x="56" y="58" width="4" height="34" fill="#8FB89A"/>
+<text x="76" y="84" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" letter-spacing="1.5" fill="#8FB89A">04 / game</text>
+<text x="56" y="203" font-family="ui-sans-serif,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="44" font-weight="700" fill="#F3F5F4">game-vtuber</text>
+<text x="56" y="243" font-family="ui-sans-serif,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="18" fill="#A9B4AE">2D catch-the-item game for OBS</text>
+<text x="56" y="392" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" fill="#6E7A74">Phaser 4 · TypeScript · Vite</text>
+<rect x="56" y="405" width="128" height="2" fill="#8FB89A" opacity=".55"/>
+</svg>

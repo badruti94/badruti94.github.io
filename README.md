@@ -23,8 +23,8 @@ Situs portofolio pribadi, disajikan lewat **GitHub Pages**: <https://badruti94.g
   PT Integrasi Logistik Cipta Solusi
 - **Education** — Universitas Siber Asia (S1, berjalan) dan Politeknik Negeri Cilacap (D3)
 - **Skills** — dikelompokkan per kategori
-- **Projects** — 6 kartu statis: `pulsa-online`, `toko-buku`, `rp-chat`,
-  `inventory-order-api`, `oauth-demo`, `pdfcomp`
+- **Projects** — 5 kartu statis: `pulsa-online`, `toko-buku`, `rp-chat`, `game-vtuber`
+  (dengan demo live), `oauth-demo`
 - **Contact** — email, GitHub, LinkedIn, WhatsApp, CV
 
 Kartu proyek ditulis langsung di `index.html` (bukan dirender JavaScript), jadi isinya
