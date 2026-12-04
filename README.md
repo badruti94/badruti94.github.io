@@ -19,12 +19,12 @@ Situs portofolio pribadi, disajikan lewat **GitHub Pages**: <https://badruti94.g
 ## Bagian halaman
 
 - **Hero / About** — nama, role, ringkasan, CTA
-- **Experience** — 3 perusahaan: PT Nashta Global Utama, PT Blend Media Kreasi,
-  PT Integrasi Logistik Cipta Solusi
-- **Education** — Universitas Siber Asia (S1, berjalan) dan Politeknik Negeri Cilacap (D3)
 - **Skills** — dikelompokkan per kategori
 - **Projects** — 5 kartu statis: `pulsa-online`, `toko-buku`, `rp-chat`, `game-vtuber`
   (dengan demo live), `oauth-demo`
+- **Experience** — 3 perusahaan: PT Nashta Global Utama, PT Blend Media Kreasi,
+  PT Integrasi Logistik Cipta Solusi
+- **Education** — Universitas Siber Asia (S1, berjalan) dan Politeknik Negeri Cilacap (D3)
 - **Contact** — email, GitHub, LinkedIn, WhatsApp, CV
 
 Kartu proyek ditulis langsung di `index.html` (bukan dirender JavaScript), jadi isinya
