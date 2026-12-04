@@ -299,6 +299,14 @@ nav { margin-left: auto; min-width: 0; }
 .job-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 16px; }
 .job-head .meta { margin: 0; font-family: var(--mono); font-size: .85rem; color: var(--muted); }
 
+.job + .job { margin-top: 16px; }
+.at { color: var(--muted); font-weight: 400; }
+
+.edu { list-style: none; margin: 26px 0 0; padding: 0; display: grid; gap: 14px; }
+.edu li { padding: 20px 22px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow); }
+.edu .job-head { align-items: baseline; }
+.edu .meta { margin: 0; font-family: var(--mono); font-size: .85rem; color: var(--muted); }
+
 .bullets { margin: 18px 0 0; padding-left: 20px; color: var(--muted); }
 .bullets li { margin-bottom: 8px; }
 .bullets li::marker { color: var(--accent); }

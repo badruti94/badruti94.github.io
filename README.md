@@ -19,7 +19,9 @@ Situs portofolio pribadi, disajikan lewat **GitHub Pages**: <https://badruti94.g
 ## Bagian halaman
 
 - **Hero / About** — nama, role, ringkasan, CTA
-- **Experience** — ringkasan pekerjaan (nama perusahaan masih perlu diisi)
+- **Experience** — 3 perusahaan: PT Nashta Global Utama, PT Blend Media Kreasi,
+  PT Integrasi Logistik Cipta Solusi
+- **Education** — Universitas Siber Asia (S1, berjalan) dan Politeknik Negeri Cilacap (D3)
 - **Skills** — dikelompokkan per kategori
 - **Projects** — 6 kartu statis: `pulsa-online`, `toko-buku`, `rp-chat`,
   `inventory-order-api`, `oauth-demo`, `pdfcomp`
@@ -51,7 +53,7 @@ GitHub Pages menyajikan branch `master` dari root. Push ke `master` berarti lang
 - Tidak ada build step, tidak ada dependency eksternal — ikon berupa SVG inline.
 - `og-image.png` sebaiknya diperbarui kalau judul/role berubah (bisa dibuat dari
   template HTML 1200x630 lalu di-screenshot).
-- Nama perusahaan dan periode di bagian Experience masih placeholder: cari komentar
-  `TODO(badru)` di `index.html`.
+- Bagian Experience dan Education diambil dari CV; perbarui `index.html` kalau ada perubahan
+  pekerjaan atau gelar.
 
 MIT License — lihat [LICENSE](LICENSE).
