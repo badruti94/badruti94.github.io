@@ -184,6 +184,9 @@ nav { margin-left: auto; min-width: 0; }
 .nav a:hover { color: var(--text); background: var(--accent-soft); text-decoration: none; }
 .nav a[aria-current="true"] { color: var(--text); background: var(--accent-soft); }
 
+/* short nav labels on narrow screens */
+.nav-sm { display: none; }
+
 .theme-toggle {
   flex: none;
   display: grid;
@@ -411,8 +414,9 @@ nav { margin-left: auto; min-width: 0; }
   .section { padding-block: 56px; }
 }
 
-@media (max-width: 720px) {
-  .header-inner { flex-wrap: wrap; gap: 10px 16px; }
+/* below ~860px the brand, nav and toggle no longer fit on one row */
+@media (max-width: 860px) {
+  .header-inner { flex-wrap: wrap; gap: 8px 16px; padding-block: 6px; }
   nav { order: 3; flex-basis: 100%; margin-left: 0; }
   .nav a { padding: 7px 10px; }
   .theme-toggle { margin-left: auto; }
@@ -424,9 +428,15 @@ nav { margin-left: auto; min-width: 0; }
   .container { padding-inline: 18px; }
   .cards { grid-template-columns: 1fr; }
   .cta .btn { flex: 1 1 100%; justify-content: center; }
-  /* keep all five nav items reachable without sideways scrolling */
-  .nav { flex-wrap: wrap; overflow: visible; row-gap: 2px; }
-  .nav a { padding: 6px 9px; font-size: .88rem; }
+  /* six items on one row: shorter labels, tighter links */
+  .nav { flex-wrap: nowrap; overflow-x: auto; }
+  .nav a { padding: 6px 8px; font-size: .82rem; }
+  .nav-lg { display: none; }
+  .nav-sm { display: inline; }
+}
+
+@media (max-width: 400px) {
+  .nav a { padding: 5px 6px; font-size: .76rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
